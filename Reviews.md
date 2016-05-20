@@ -1,5 +1,3 @@
-#REVIEWS
-
 ##New York Times
 Desk Set was released in 1957 and received a [mixed review](http://www.nytimes.com/movie/review?res=9D03E3D91631E63ABC4E52DFB366838C649EDE)
 
