@@ -1,4 +1,4 @@
-#Actor | #Character
+#Actor | Character
 ------ | ----------
 Katherine Hepburn | Bunny Watson
 Spencer Tracy | Richard Sumner
